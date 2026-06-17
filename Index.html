@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eshan Portfolio</title>
+ 
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+ 
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+ 
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+
+    <!-- SupaBase DB Connnection -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+ 
+  <body>
+ 
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header>
+      <nav class="navbar">
+ 
+        <!-- Logo -->
+        <div class="logo">
+          <span class="logo-icon">Ek</span>
+          <span class="logo-text">Eshan</span>
+        </div>
+ 
+        <!-- Nav Links -->
+        <ul class="nav-links">
+          <li><a href="#home" class="active"><b>Home</b></a></li>
+          <li><a href="#about"><b>About'us</b></a></li>
+          <li><a href="#skills"><b>Skills</b></a></li>
+          <li><a href="#education"><b>Education</b></a></li>
+          <li><a href="#projects"><b>Work</b></a></li>
+          <li><a href="#certificates"><b>Certificates</b></a></li>
+          <li><a href="#contact"><b>Contact</b></a></li>
+        </ul>
+ 
+        <div class="hamburger" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+ 
+      </nav>
+    </header>
+ 
+ 
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+ 
+      <div class="hero-left">
+        <h1 class="intro">Hi There,</h1>
+        <h1 class="intro">
+          I'm <span class="fname">Eshan</span>
+          <span class="lname">Kadam</span>
+        </h1>
+        <h3 class="role">
+          I Am Into <span class="highlight" id="typing"></span>
+        </h3>
+ 
+        <a href="#about">
+          <button class="btn">
+            About Me
+            <i class="fa-solid fa-arrow-down arrow"></i>
+          </button>
+        </a>
+ 
+       
+      </div>
+ 
+      <div class="hero-right">
+        <img src="Images/profilepic.jpg" alt="profile image" />
+      </div>
+ 
+    </section>
+ 
+ 
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+ 
+      <h2 class="about-title">
+        <i class="fa-solid fa-user"></i> About <span> Me </span>
+      </h2>
+ 
+      <div class="about-container">
+ 
+        <!-- Left Image -->
+        <div class="about-left">
+          <img src="Images/about.jpg" alt="profile image" />
+        </div>
+ 
+        <!-- Right Content -->
+        <div class="about-right">
+          <h3>I'am Eshan</h3>
+          <h4>College Student</h4>
+ 
+          <p class="about-text">
+            👏 Hello there! Welcome to my portfolio.
+            <br><br>
+            I am an ambitious and passionate student currently
+            pursuing my Bachelor's degree. My journey in technology started with
+            curiosity about how things work, which led me into programming.
+          </p>
+ 
+          <p><span class="info-title">Email :</span> eshankadam33@gmail.com</p>
+          <p><span class="info-title">Place :</span> Pune, India</p>
+ 
+          <a href=".pdf" target="_blank" class="btn">Resume</a>
+        </div>
+ 
+      </div>
+ 
+    </section>
+ 
+ 
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills">
+ 
+      <h2 class="skills-title">
+        <i class="fa-solid fa-laptop-code"></i>
+        Skills & <span>Abilities</span>
+      </h2>
+ 
+      <div class="skills-container">
+        <div class="skills-card">
+          <img src="Images/HTMLICON.png" alt="HTML" />
+          <p>HTML 5</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/cssicon.png" alt="CSS" />
+          <p>CSS 3</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/js.png" alt="JavaScript" />
+          <p>Javascript</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/python.png" alt="Python" />
+          <p>Python</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/java.png" alt="Java" />
+          <p>Java</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/C.png" alt="C" />
+          <p>C</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/bootstrap.png" alt="Bootstrap" />
+          <p>BootStrap</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/mysql.png" alt="MySQL" />
+          <p>My SQL</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/RR.png" alt="R Studio" />
+          <p>R Studio</p>
+        </div>
+        <div class="skills-card">
+          <img src="Images/MSOFFICE.png" alt="MS Office" />
+          <p>MS Office</p>
+        </div>
+      </div>
+ 
+    </section>
+ 
+ 
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section class="education" id="education">
+ 
+      <h2 class="education-title">
+        <i class="fa-solid fa-graduation-cap"></i>
+        My <span>Education</span>
+      </h2>
+ 
+      <p class="education-subtitle">
+        The goal of education is not a degree, but a transformed mind.
+      </p>
+ 
+      <div class="education-container">
+ 
+        <!-- Card 1 -->
+        <div class="edu-card">
+          <div class="edu-image">
+            <img src="Images/modern.png" alt="Collage img" />
+          </div>
+          <div class="edu-content">
+            <h3>Bachelor of Computer Application</h3>
+            <h4>Modern Collage Of Arts Commerece & Science, Pune</h4>
+            <p class="edu-year" style="color: rgb(255, 106, 0)">2025-2028 | Pursuing</p>
+          </div>
+        </div>
+ 
+        <!-- Card 2 -->
+        <div class="edu-card">
+          <div class="edu-image">
+            <img src="Images/Arihantcollege.jfif" alt="HSC img" />
+          </div>
+          <div class="edu-content">
+            <h3>Junior College</h3>
+            <h4>Arihant College of Arts , Commerece and Science</h4>
+            <p class="edu-year">2021-2024 Completed</p>
+          </div>
+        </div>
+ 
+        <!-- Card 3 -->
+        <div class="edu-card">
+          <div class="edu-image">
+            <img src="Images/SMChoksey.jfif" alt="School img" />
+          </div>
+          <div class="edu-content">
+            <h3>Secondary School Certificate (SSC)</h3>
+            <h4>S . M . Choksey High School </h4>
+            <p class="edu-year">2021-2022 Completed</p>
+          </div>
+        </div>
+ 
+      </div>
+ 
+    </section>
+ 
+ 
+    <!-- ===== CERTIFICATES SECTION ===== -->
+    <section class="certificates" id="certificates">
+ 
+      <h2 class="certi-title">Certificates 🎖</h2>
+      <p class="certi-sub">Explore my certifications — technical & others.</p>
+ 
+      <div class="certi-container">
+ 
+        <!-- Card 1 -->
+        <div class="certi-card">
+          <img src="Images/Deloitte.png" alt="certificate preview" />
+          <div class="certi-info">
+            <h3>Cyber Security</h3>
+            <span>Deloitte Australia - Cyber Job Simulation Forage . 2026</span>
+            <button class="certi-btn" data-img="Images/Deloitte.png">
+              View Certificate
+            </button>
+          </div>
+        </div>
+ 
+        <!-- Card 2 -->
+        <div class="certi-card">
+          <img src="Images/CyberSecurityAwareness.jfif" alt="certificate preview" />
+          <div class="certi-info">
+            <h3>Cyber Security</h3>
+            <span>Cybersecurity Awareness: Cybersecurity Terminology • 2026</span>
+            <button class="certi-btn" data-img="Images/CyberSecurityAwareness.jfif">
+              View Certificate
+            </button>
+          </div>
+        </div>
+ 
+        <!-- Card 3 -->
+        <div class="certi-card">
+          <img src="Images/Microsoft.png" alt="certificate preview" />
+          <div class="certi-info">
+            <h3>Microsoft</h3>
+            <span>Microsoft Security Essentials Professional Certificate by Microsoft and LinkedIn • 2026</span>
+            <button class="certi-btn" data-img="Images/Microsoft.png">
+              View Certificate
+            </button>
+          </div>
+        </div>
+ 
+        <!-- Card 4 -->
+        <div class="certi-card">
+          <img src="Images/Threat.png" alt="certificate preview" />
+          <div class="certi-info">
+            <h3>Cyber Security</h3>
+            <span>The Cybersecurity Threat Landscape • 2026</span>
+            <button class="certi-btn" data-img="Images/Threat.png">
+              View Certificate
+            </button>
+          </div>
+        </div>
+
+
+        <!-- Card 5 -->
+        <div class="certi-card">
+          <img src="Images/tally.jpeg" alt="certificate preview" />
+          <div class="certi-info">
+            <h3>Tally Prime</h3>
+            <span>Disha Computer Institute • 2022</span>
+            <button class="certi-btn" data-img="Images/tally.jpeg">
+              View Certificate
+            </button>
+          </div>
+        </div>
+ 
+      </div>
+ 
+    </section>
+ 
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects">
+ 
+      <h2 class="project-title">Projects <span>Made</span></h2>
+ 
+      <div class="projects-container">
+ 
+        <!-- Project 1 -->
+        <div class="project-card">
+          <img src="Images/Portfolio.png" alt="portfolio" />
+          <div class="project-overlay">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio using HTML CSS JS</p>
+            <div class="project-btns">
+              <a href="Index.html" class="view-btn">View</a>
+            </div>
+          </div>
+          <div class="project-label">Portfolio Website</div>
+        </div>
+ 
+        <!-- Project 2 -->
+        <div class="project-card">
+          <img src="Images/websiteimg.png" alt="E-Commerce" />
+          <div class="project-overlay">
+            <h3>Mobile Shopee Website</h3>
+            <p>Build using HTML CSS & JS</p>
+            <div class="project-btns">
+              <a href="Mobile shoppee.html" class="view-btn">View</a>
+            </div>
+          </div>
+          <div class="project-label">E-Commerce Shope</div>
+        </div>
+      </div>
+ 
+    </section>
+ 
+ 
+<!-- ===== CONTACT SECTION ===== -->
+<section class="contact" id="contact">
+
+  <h2 class="contact-title">😊 Get In <span>Touch</span></h2>
+
+  <div class="contact-container">
+
+    <!-- Left Image -->
+    <div class="contact-left">
+      <img src="Images/contactimg.png" alt="contact image" />
+    </div>
+
+    <!-- Right Form -->
+    <div class="contact-right">
+
+      <!-- Message Box -->
+      <div id="form-message" style="display:none;"></div>
+
+      <form id="contactForm">
+
+        <div class="input-box">
+          <i class="fa-solid fa-user"></i>
+          <input type="text" id="name" placeholder="Enter Your Name" required />
+        </div>
+
+        <div class="input-box">
+          <i class="fa-solid fa-envelope"></i>
+          <input type="email" id="email" placeholder="Enter Your Email" required />
+        </div>
+
+        <div class="input-box">
+          <i class="fa-solid fa-phone"></i>
+          <input type="text" id="phone" placeholder="Enter Number" required />
+        </div>
+
+        <div class="input-box textarea">
+          <i class="fa-solid fa-comment"></i>
+          <textarea id="message" placeholder="Message"></textarea>
+        </div>
+
+        <button class="contact-btn" type="submit" id="submitBtn">Submit ✈</button>
+
+      </form>
+    </div>
+
+  </div>
+
+</section>
+ 
+ 
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+ 
+      <div class="container">
+ 
+        <!-- Left -->
+        <div class="footer-col">
+          <h3>Eshan's Portfolio</h3>
+          <p>Thank you for visiting my personal portfolio website.
+            Connect with me over socials.</p>
+          <p>Keep Rising 🚀. Connect with me over live chat!</p>
+        </div>
+ 
+        <!-- Middle -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+          </ul>
+        </div>
+ 
+        <!-- Right -->
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <p><i class="fa-solid fa-phone"></i> +91 8262095287</p>
+          <p><i class="fa-solid fa-envelope"></i> eshankadam33@gmail.com</p>
+          <p><i class="fa-solid fa-location-dot"></i> Pune, Maharashtra, India - 411036</p>
+ 
+      </div>
+ 
+      <div class="footer-bottom">
+        Designed With ❤️ By <span>Eshan</span>
+      </div>
+ 
+    </footer>
+ 
+ 
+    <!-- ===== CERTIFICATE MODAL POPUP ===== -->
+    <div id="certiModal" class="certi-modal">
+      <span class="close-modal">&times;</span>
+      <img id="certiPreview" class="certi-preview" alt="certificate" />
+    </div>
+ 
+ 
+    <!-- ===== SCRIPTS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+
+  /* Typed.js - Typing Animation */
+  var typed = new Typed("#typing", {
+    strings: ["Cyber Security", "Frontend Developing", "Cber-Security Analyst"],
+    typeSpeed: 70,
+    backSpeed: 40,
+    backDelay: 1500,
+    loop: true,
+  });
+
+  /* Certificate Modal */
+  const modal = document.getElementById("certiModal");
+  const preview = document.getElementById("certiPreview");
+  const buttons = document.querySelectorAll(".certi-btn");
+  const closeBtn = document.querySelector(".close-modal");
+
+  /* Open modal */
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const img = btn.getAttribute("data-img");
+      preview.src = img;
+      modal.style.display = "flex";
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  /* Close button */
+  closeBtn.onclick = () => {
+    modal.style.display = "none";
+    preview.src = "";
+    document.body.style.overflow = "auto";
+  };
+
+  /* Click outside to close */
+  modal.onclick = (e) => {
+    if (e.target === modal) {
+      modal.style.display = "none";
+      preview.src = "";
+      document.body.style.overflow = "auto";
+    }
+  };
+
+  /* Hamburger Menu Toggle */
+  function toggleMenu() {
+    const nav = document.querySelector(".nav-links");
+    nav.classList.toggle("open");
+  }
+
+  /* ===== SUPABASE CONTACT FORM ===== */
+  window.addEventListener("load", function () {
+    const supabase = window.supabase.createClient(
+      "https://yinhvjgrhhewahfnoifx.supabase.co",
+      "sb_publishable_9oysHSumYyInbH72BIvk1A_NBp-AgxE"
+    );
+
+    document.getElementById("contactForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+
+      const submitBtn = document.getElementById("submitBtn");
+      const msgBox = document.getElementById("form-message");
+
+      const name    = document.getElementById("name").value.trim();
+      const email   = document.getElementById("email").value.trim();
+      const phone   = document.getElementById("phone").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      submitBtn.textContent = "Sending... ⏳";
+      submitBtn.disabled = true;
+
+      const { error } = await supabase
+        .from("contacts")
+        .insert([{ name, email, phone, message }]);
+
+      if (error) {
+        msgBox.style.cssText = "display:block; background:#fee2e2; color:#991b1b; border-radius:8px; padding:12px 18px; margin-bottom:16px;";
+        msgBox.textContent = "❌ Something went wrong. Please try again!";
+      } else {
+        msgBox.style.cssText = "display:block; background:#d1fae5; color:#065f46; border-radius:8px; padding:12px 18px; margin-bottom:16px;";
+        msgBox.textContent = "✅ Message sent! I'll get back to you soon 😊";
+        document.getElementById("contactForm").reset();
+      }
+
+      submitBtn.textContent = "Submit ✈";
+      submitBtn.disabled = false;
+      setTimeout(() => { msgBox.style.display = "none"; }, 5000);
+    });
+  });
+
+</script>
+ 
+  </body>
+</html>
